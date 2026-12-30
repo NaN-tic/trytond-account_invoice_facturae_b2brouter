@@ -165,3 +165,7 @@ msgstr "B2BRouter"
 msgctxt "selection:ir.cron,method:"
 msgid "Update invoice B2BRouter state"
 msgstr "Actualitza l'estat de la factura B2BRouter"
+
+msgctxt "view:account.invoice:"
+msgid "B2Brouter Information"
+msgstr "Informació de B2Brouter"
